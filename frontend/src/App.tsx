@@ -3,6 +3,7 @@ import { ExerciseList, PeopleList } from "./components/Catalog";
 import { Datalists } from "./components/common";
 import { DataTools, History } from "./components/History";
 import { InventoryEditor } from "./components/InventoryEditor";
+import { NotesLog } from "./components/Notes";
 import { PRHelper, TargetsOverview } from "./components/Overview";
 import { SessionView } from "./components/SessionView";
 import { StartSession } from "./components/StartSession";
@@ -47,6 +48,7 @@ export default function App() {
         <div id="best-lookup">
           <BestLookup />
           <PRHelper />
+          <NotesLog />
         </div>
       </div>
       {home && <TargetsOverview />}

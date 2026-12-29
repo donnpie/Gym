@@ -46,6 +46,7 @@ over. If you ever need it, it's in the git history up to commit `79c0144`.
 - **Exercises and People:** lists with history, rename (applies everywhere) and merge (folds duplicates together).
   A person can appear only once per session.
 - **History:** every past session, filterable by person and exercise.
+- **Notes:** pick a person and an exercise to see every note they've written on it, newest first.
 
 ## Layout
 

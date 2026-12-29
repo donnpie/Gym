@@ -1303,6 +1303,18 @@ button.icon {
 .history-filters select { padding: 6px 8px; font-size: 13px; }
 .history-filters button { padding: 6px 12px; font-size: 13px; }
 
+/* Notes log */
+.notes-log-row {
+  display: flex;
+  gap: 12px;
+  padding: 8px 0;
+  border-top: 1px solid var(--border);
+  font-size: 13px;
+}
+.notes-log-row:first-child { border-top: none; padding-top: 0; }
+.notes-log-date { color: var(--muted); flex: 0 0 120px; }
+.notes-log-text { flex: 1; min-width: 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+
 /* Add a person to an active session */
 .add-person-row {
   display: flex;
