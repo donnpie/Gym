@@ -559,40 +559,6 @@ button.icon {
 }
 
 /* PR helper card (home view) */
-.quick-picks { margin-top: 12px; }
-.quick-picks-label {
-  font-size: 12px;
-  color: var(--muted);
-  margin-bottom: 6px;
-}
-.quick-picks-row {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px;
-}
-.quick-pick {
-  background: var(--panel-2);
-  color: var(--text);
-  border: 1px solid var(--border);
-  padding: 6px 10px;
-  font-size: 13px;
-  font-weight: 400;
-  border-radius: 6px;
-  display: inline-flex;
-  align-items: baseline;
-  gap: 8px;
-}
-.quick-pick:hover {
-  border-color: var(--accent);
-  color: var(--accent);
-  background: var(--panel-2);
-}
-.quick-pick-wt {
-  color: var(--accent);
-  font-weight: 500;
-  font-variant-numeric: tabular-nums;
-}
-.quick-pick:hover .quick-pick-wt { color: var(--accent); }
 .helper-calc-root { margin-top: 12px; }
 
 /* Plate calculator (per-exercise) */

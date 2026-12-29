@@ -50,7 +50,6 @@ export function TargetsOverview() {
 }
 
 export function PRHelper() {
-  const { prs } = useStore();
   const [weight, setWeight] = useState("");
   const w = Number(weight);
   return (
@@ -61,19 +60,6 @@ export function PRHelper() {
           onChange={e => setWeight(e.target.value)} />
       </div>
       <div className="helper-calc-root">{w > 0 && <PRCalc weight={w} showReps />}</div>
-      {prs.length > 0 && (
-        <div className="quick-picks">
-          <div className="quick-picks-label">Or pick a known PR</div>
-          <div className="quick-picks-row">
-            {prs.map(p => (
-              <button key={`${p.person_id}:${p.exercise_id}`} className="quick-pick" onClick={() => setWeight(String(p.weight_kg))}>
-                <span className="quick-pick-name">{p.person} · {p.exercise}</span>
-                <span className="quick-pick-wt">{p.weight_kg} kg</span>
-              </button>
-            ))}
-          </div>
-        </div>
-      )}
     </Section>
   );
 }
